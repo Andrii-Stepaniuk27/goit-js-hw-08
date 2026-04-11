@@ -90,11 +90,12 @@ function clickImages(event) {
     if (event.target.nodeName !== "IMG") {
     return;
   }
-  const largeImageUrl = event.target.dataset.source;
+    const largeImageUrl = event.target.dataset.source;
+    const imageAlt = event.target.alt;
 
  const instance = basicLightbox.create(`
 	<div class="modal">
-        <img src="${largeImageUrl}" alt="${images.description}" width="1112" height="640">
+        <img src="${largeImageUrl}" alt="${imageAlt}" width="1112" height="640">
     </div>
 `)  
     instance.show();
